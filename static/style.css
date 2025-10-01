@@ -1,0 +1,15 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin:0; background:#f4f4f4; }
+header { background:#007BFF; color:white; padding:15px 30px; display:flex; justify-content:space-between; align-items:center; }
+header a { color:white; margin-left:15px; text-decoration:none; font-weight:bold; }
+header a:hover { text-decoration:underline; }
+main { padding:20px; max-width:900px; margin:auto; }
+.post-card { background:white; padding:20px; margin-bottom:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1); }
+.post-card h3 { margin:0; }
+.post-card p { color:#555; }
+button { padding:10px 20px; background:#007BFF; color:white; border:none; border-radius:5px; cursor:pointer; }
+button:hover { background:#0056b3; }
+input, textarea { width:100%; padding:10px; margin:5px 0 15px 0; border-radius:5px; border:1px solid #ccc; }
+.flashes { list-style:none; padding:0; margin:10px 0; }
+.flashes li { background: #d4edda; padding:10px; border-radius:5px; color:#155724; margin-bottom:5px; }
+.comment { background:#f1f1f1; padding:10px; border-radius:5px; margin-bottom:10px; }
+.comment p { margin:0; color:#333; }

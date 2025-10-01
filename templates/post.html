@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="post-card">
+    <h2>{{ post[1] }}</h2>
+    <p>By {{ post[3] }} | {{ post[4] }}</p>
+    <p>{{ post[2] }}</p>
+
+    {% if session.get('user') == post[3] %}
+        <a href="{{ url_for('edit_post', id=post[0]) }}"><button>Edit</button></a>
+        <a href="{{ url_for('delete_post', id=post[0]) }}" onclick="return confirm('Are you sure?');"><button>Delete</button></a>
+    {% endif %}
+</div>
+
+<h3>Comments</h3>
+{% for comment in comments %}
+<div class="comment">
+    <p><strong>{{ comment[2] }}:</strong> {{ comment[3] }} <small>{{ comment[4] }}</small></p>
+</div>
+{% endfor %}
+
+{% if session.get('user') %}
+<form method="POST">
+    <textarea name="comment" placeholder="Add a comment..." required></textarea>
+    <button type="submit">Post Comment</button>
+</form>
+{% else %}
+<p><a href="{{ url_for('login') }}">Login</a> to comment.</p>
+{% endif %}
+{% endblock %}
